@@ -1,0 +1,14 @@
+body {
+    background-color: #0f172a;
+    color: white;
+}
+
+.stButton>button {
+    background-color: #22c55e;
+    color: white;
+    border-radius: 10px;
+}
+
+.stTextInput>div>div>input {
+    border-radius: 10px;
+}
